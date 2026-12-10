@@ -5,22 +5,16 @@
 </p>
 
 <p align="center">
-  <i>Building systems that scale. Not just apps that run.</i>
+  <i>From idea to production.</i>
 </p>
 
 ---
 
-## About Me
+## About
 
-I'm a **Full-Stack Developer** with a strong **DevOps & Cloud mindset**.  
-I focus on building **production-ready applications** with clean architecture and automation.
-
-- I bridge the gap between **code and infrastructure**
-- I build **scalable, secure, and maintainable systems**
-- Currently exploring **Next.js, Kubernetes & Terraform**
-- AWS Certified Cloud Practitioner
-- Built a **full-stack + CI/CD production app** (Spring Boot + Angular + Flutter + MongoDB)
-- Master **CTO & Tech Lead** @ HETIC (2025–2027)
+Full-Stack Developer with a DevOps mindset.
+Master's student in CTO & Tech Lead at HETIC and 42 Paris.
+Looking for an apprenticeship in Full-Stack / DevOps.
 
 ---
 
@@ -65,10 +59,10 @@ Certifications   AWS Cloud Practitioner, Cisco CCNA, LPI Linux Essentials
 
 ---
 
-## Fun Zone (Better Version)
+## Fun Zone 
 
-> “First, solve the problem. Then, write the code.” – John Johnson  
->  
+> “The hardest single part of building a software system is deciding precisely what to build.” – Frederick Brooks 
+> 
 > But let's be honest…
 
 <p align="center">
