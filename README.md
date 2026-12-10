@@ -12,7 +12,7 @@
 
 ## About Me
 
-I'm a **Full-Stack Developer** Java(SpringBoot)/Angular with a strong **DevOps & Cloud mindset**.  
+I'm a **Full-Stack Developer** with a strong **DevOps & Cloud mindset**.  
 I focus on building **production-ready applications** with clean architecture and automation.
 
 - I bridge the gap between **code and infrastructure**
@@ -24,68 +24,17 @@ I focus on building **production-ready applications** with clean architecture an
 
 ---
 
-## Tech Stack
+## Stack
 
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart">
-</p>
-
----
-
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot">
-  <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony">
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask">
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white">
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet">
-</p>
-
----
-
-### Frontend & Mobile
-<p>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter">
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap">
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css">
-</p>
-
----
-
-### Databases
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb">
-</p>
-
----
-
-### DevOps & Cloud
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions">
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux">
-</p>
-
----
-
-### Tools
-<p>  
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white">
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white">
-</p>
+```text
+Languages        Java, C, TypeScript, JavaScript, Python, PHP, SQL
+Backend          Spring Boot, NestJS, Flask, Symfony
+Frontend/Mobile  Angular, React, Next.js, Flutter, Tailwind CSS
+Databases        PostgreSQL, MySQL, MongoDB
+DevOps/Cloud     Docker, GitHub Actions, Jenkins, AWS, Linux
+Tools            Git, Jira
+Certifications   AWS Cloud Practitioner, Cisco CCNA, LPI Linux Essentials
+```
 
 ---
 
