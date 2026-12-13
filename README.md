@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <i>From idea to production.</i>
+  <i>Build. Ship. Learn. Repeat.</i>
 </p>
 
 ---
