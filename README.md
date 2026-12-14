@@ -21,7 +21,7 @@ Looking for an apprenticeship in Full-Stack / DevOps.
 ## Stack
 
 ```text
-Languages        Java, C, TypeScript, JavaScript, Python, PHP, SQL
+Languages        Java, C, TypeScript, JavaScript, Python, PHP, C++, C#, SQL
 Backend          Spring Boot, NestJS, Flask, Symfony
 Frontend/Mobile  Angular, React, Next.js, Flutter, Tailwind CSS
 Databases        PostgreSQL, MySQL, MongoDB
